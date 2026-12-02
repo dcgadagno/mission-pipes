@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Modified by Dominic Gadagno - December 2, 2026
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
 #
